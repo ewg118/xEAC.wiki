@@ -26,6 +26,6 @@ Edit `/var/lib/tomcat7/webapps/orbeon/WEB-INF/web.xml` and scroll to the bottom 
         <session-timeout>720</session-timeout>
     </session-config>
 
-In essence, this restricts anything in the /xeac/admin/* namespace to an authenticated user from the harvester-admin Tomcat role. The authentication method is BASIC (in contrast with FORM), so the login is performed through a browser popup window rather than a web page.
+In essence, this restricts anything in the /xeac/admin/* namespace to an authenticated user from the xeac-admin Tomcat role. The authentication method is BASIC (in contrast with FORM), so the login is performed through a browser popup window rather than a web page.
 
 **Note** The backend XForms web form pages do not function via Apache Proxypass, so you will have to access the administrative section through Orbeon directly at port 8080. The public user interface functions behind Proxypass.
