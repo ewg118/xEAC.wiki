@@ -6,8 +6,8 @@ The application can be deployed on any platform, but a stable Linux server distr
 1. [Installing Tomcat](https://github.com/ewg118/xEAC/wiki/Installing-Tomcat)
 1. [Deploying Orbeon](https://github.com/ewg118/xEAC/wiki/Deploying-Orbeon)
 1. [Cloning the xEAC Github Repository](https://github.com/ewg118/xEAC/wiki/Cloning-the-xEAC-Github-Repository)
-1. Deploying Solr
-1. Deploying eXist
+1. [Deploying Solr](https://github.com/ewg118/xEAC/wiki/Deploying-Solr)
+1. [Deploying eXist](https://github.com/ewg118/xEAC/wiki/Deploying-eXist)
 1. [Tomcat Authentication (Optional, but recommended for production)](https://github.com/ewg118/xEAC/wiki/Tomcat-Authentication)
 1. [Deploying Fuseki (Optional)](https://github.com/ewg118/xEAC/wiki/Deploying-Fuseki)
 
