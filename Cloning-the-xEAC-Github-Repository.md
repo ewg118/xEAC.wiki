@@ -4,7 +4,7 @@ The xEAC Github repository must be cloned onto the server and a symlink placed i
 1. The repository may be cloned anywhere on the server, but I have always preferred to create `/usr/local/projects`
 1. After creating /usr/local/projects, do a `git clone git@github.com:ewg118/xEAC.git` to clone the repository within this location. **Note: By default, this will clone the folder as xEAC. References in Orbeon are case sensitive to 'xeac', so you may want to rename this folder or create a lower-case symlink in the step below**
 1. Create a symlink within $TOMCAT_HOME/webapps/orbeon/WEB-INF/resources/apps/ to /usr/local/projects/xeac
-1. Navigate to the Harvester folder and give write permission to the 'download' folder to all users so that the XForms Admin interface can write RDF/XML, TTL, and JSON-LD data dumps in this location.
+1. Navigate to xeac/solr-home/1.5/main and create a 'data' folder. Change the owner of this folder to tomcat7:tomcat7, e.g., `sudo chown -R tomcat7:tomcat7 /usr/local/projects/xeac/solr-home/1.5/main/data` so that Solr can read and write to it. Substitute the folder name as necessary.
 
 After following these instructions, the home page of the public user interface will be available at http://servername:8080/orbeon/xeac/ and the admin panel will be available at http://servername:8080/orbeon/xeac/admin/
     
