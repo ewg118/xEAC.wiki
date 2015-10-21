@@ -11,9 +11,9 @@ xEAC requires [Apache Solr](http://lucene.apache.org/solr/) to power its public 
 1. Create solr.xml in $TOMCAT_HOME/conf/Catalina/localhost
 1. Insert the following XML fragment (substituting directory paths when necessary):
 
-   <Context docBase="/var/lib/tomcat7/webapps/solr.war" debug="0" crossContext="true" >
+   `<Context docBase="/var/lib/tomcat7/webapps/solr.war" debug="0" crossContext="true" >
       <Environment name="solr/home" type="java.lang.String" value="/usr/local/projects/xeac/solr-home" override="true" />
-   </Context>
+   </Context>`
 
 $XEAC_HOME/solr-home/solr.xml contains contains multicore information. By default it includes the following snippet of XML: 
 
